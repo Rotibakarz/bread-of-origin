@@ -6,7 +6,7 @@ socialImage: blank
 [[index|Home]] ❯ [[Setups|Setups]] ❯ [[HighLow|High/Lows]]
 # High/Lows
 ## Fuzzies
-- [[TKs]] `5/5`
+- [[TK Spell]] `5/5`
 - [[Basic Aquila Fuzzy]] `4/5`
 - [[Basic Tardus Fuzzy]] `4/5`
 - [[TKBRC Fuzzy]] `5/5`

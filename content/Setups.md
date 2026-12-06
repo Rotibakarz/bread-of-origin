@@ -15,6 +15,7 @@ socialImage: my-images/tnn-cover-1.gif
 - ![[tp.png|30]] [[Crossups]]
 - ![[dhm.png|30]] [[Misc]]
 ## Staffs
+- ![[staff.png|30]] [[Any-Staff]]
 - ![[speed_staff.png|30]] [[Speed Staff]]
 - ![[slow_staff.png|30]] [[Slow Staff]]
 - ![[highpass.png|30]] [[Highpass]]
