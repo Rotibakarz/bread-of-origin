@@ -23,20 +23,21 @@ I’d say it’s one of the first more ‘advanced’ things you should learn if
 
 In the first example, although Asuka has frame advantage, because he gets pushed out too far he has to waste time running back in which gets him mashed on by Sol. In the second example, because the Dash Kara keeps Asuka close to Sol, he can just immediately press `5K` which catches the Sol trying to mash.
 ## How do I perform a Dash Kara?
-As stated above, you want to quickly do a special move within a 3f window after the dash cancel. The trick here is to press `c.S/5K`, slightly delay a buffered dash macro followed by your special move.
+As stated above, you want to quickly do a special move within a 3f window after the dash cancel. 
+📝Note: this 3f window only starts the moment your dash cancel actually comes out, NOT the moment you press and buffer the dash button.
 
 ```
-c.S/5K > dl 66 > 236X/214X/22X/22HX
+c.S/5K > dl 66 > dl 236X/214X/22X/22HX
 ```
+
+The trick here is to press `c.S/5K` and slightly delay a buffered dash macro followed by your special move, leaving equal amounts of delay between each button press, at least that is how I recommend to do it. How long you wish to delay each button is entirely up to you, some Asukas leave a much longer delay for their dash macro and instantly do their special, do experiment with different timings to see what is most comfortable for you.
 
 *5K > Dash > 236P*
 ![[dashkara_input_example.gif|400]]
 
-You also ideally want your buffered dash macro to come out on [5] before the special move. Not that you can't input something like `c.S/5K > dl 2366X`, however you wouldn’t be able to dashkara bookmark, recover mana or change testcase with that.
+You also ideally want your buffered dash macro to come out on [5] before the special move. Not that you can’t input something like `c.S/5K > dl 2366X`, however you wouldn’t be able to dashkara bookmark, recover mana or change testcase with that.
 
 *You'll know if you've successfully performed it by the flames behind your feet!*
 ![[dashkara_flame.gif]]
-
-📝*Note: the 3f window only starts the moment your dash actually comes out, NOT the moment you press and buffer the dash button.*
 
 
