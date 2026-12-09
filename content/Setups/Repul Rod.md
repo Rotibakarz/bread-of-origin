@@ -1,2 +1,3 @@
 # Repul Rod
-Mostly a combo tool, now setups for now
+Aliases: `Repulsion Rod`, `Push Staff`
+- Canned Tardus Mix

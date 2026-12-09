@@ -1,5 +1,7 @@
 # Grav Rod
-Aliases: `Grav Rod`, `Blackhole Staff`
+Aliases: `Gravity Rod`, `Blackhole Staff`, `Pull Staff`
+- [[Corner Arpeggio Fuzzy]] `5/5`
+- [[Corner Arpeggio Crossup]]
 - [[Roycebracket Curry Mix]]
 - [[Grav Instant Crossup]]
 - [[Corner Grav Lockdown]]
