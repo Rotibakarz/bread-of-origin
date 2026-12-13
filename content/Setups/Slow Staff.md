@@ -1,6 +1,6 @@
 # Slow Staff
 Aliases: `Slow Staff`, `Decel`, `Guardcrush Staff`
-- [[DHM Gapless Fuzzy]]
+- [[Decel DHM Fuzzy]]
 - [[Decel Arpeggio Funblockable]]
 - [[Decel TP Mix]]
 - [[Decel Accipiter Fuzzy]]

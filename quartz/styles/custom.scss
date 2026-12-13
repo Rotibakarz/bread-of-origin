@@ -88,8 +88,27 @@ blockquote.transclude > h1:first-of-type {
 }
 
 // Changes the highlight to look exactly like a Wikilink.
-// Why? Cus I don't like how External Links look different from Internal Links.
+// Why? Cus I don't like how External Links look different from Internal Links, so I'm highlighting the External Links so they both look the same.
 .text-highlight {
   color: #D97745;
   background-color: #583F35; 
+}
+
+// Imitation of a Codeblock with the added ability to display images.
+.callout[data-callout="quote"] {
+  background-color: #1F1E1D;
+  border: 1px solid #33312E;
+  padding-top: 0rem;
+  padding-bottom: 0rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.callout[data-callout="quote"] .callout-title {
+  display: none;
+}
+.callout .callout {
+  padding-top: 0.6rem;
+  padding-bottom: 0rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
 }
