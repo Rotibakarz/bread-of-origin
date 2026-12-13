@@ -95,7 +95,7 @@ blockquote.transclude > h1:first-of-type {
 }
 
 // Imitation of a Codeblock with the added ability to display images.
-.callout[data-callout="quote"] {
+.callout[data-callout="danger"] {
   background-color: #1F1E1D;
   border: 1px solid #33312E;
   padding-top: 0rem;
@@ -103,7 +103,7 @@ blockquote.transclude > h1:first-of-type {
   padding-left: 1rem;
   padding-right: 1rem;
 }
-.callout[data-callout="quote"] .callout-title {
+.callout[data-callout="danger"] .callout-title {
   display: none;
 }
 .callout .callout {

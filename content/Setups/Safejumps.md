@@ -12,7 +12,7 @@ socialImage: blank
 - [[Post-Wallbreak]]
 - [[6H]]
 - [[Post 5D BRC]]
-- [[Air Route]]
+- [[SJ j.K Air Route]]
 - [[HKD Fuzzy (Manual Timed)]]
 ## Spells
 - ![[hm.png|30]] [[2P HM Abare]]

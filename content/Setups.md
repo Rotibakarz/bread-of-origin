@@ -16,8 +16,8 @@ socialImage: my-images/tnn-cover-1.gif
 - ![[dhm.png|30]] [[Misc]]
 ## Staffs
 - ![[staff.png|30]] [[Any-Staff]]
-- ![[speed_staff.png|30]] [[Speed Staff]]
-- ![[slow_staff.png|30]] [[Slow Staff]]
+- ![[speed_staff.png|30]] [[Accel]]
+- ![[slow_staff.png|30]] [[Decel]]
 - ![[highpass.png|30]] [[Highpass]]
 - ![[lowpass.png|30]] [[Lowpass]]
 - ![[grav_rod.png|30]] [[Grav Rod]]

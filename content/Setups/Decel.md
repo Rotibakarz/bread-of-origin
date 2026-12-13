@@ -1,5 +1,6 @@
-# Slow Staff
-Aliases: `Slow Staff`, `Decel`, `Guardcrush Staff`
+[[index|Home]] ❯ [[Setups|Setups]] ❯ [[Decel]]
+# Decel
+Aliases: `Decel`, `Slow Staff`, `Guardcrush Staff`
 - [[Decel DHM Fuzzy]]
 - [[Decel Arpeggio Funblockable]]
 - [[Decel TP Mix]]

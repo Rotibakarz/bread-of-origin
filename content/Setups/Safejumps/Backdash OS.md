@@ -1,9 +1,11 @@
 [[index|Home]] ❯ [[Safejumps|Safejumps]] ❯ [[Backdash OS]]
 # Backdash OS
-Safejumps can beat Reversals and Mashes but lose to wakeup backdash, this can be easily countered by doing 
+Opponents can backdash our `j.D` meaty, the simple counterplay to this however is to just do a delayed `5K` or `2K` for consistency.
 
-Because safejumps don't have a lot of active frames, this makes them very backdash-able. However
-S
+>[!danger]
+>[!danger]
+> `j.D Meaty > dl 5K/2K`
 
-you can os this with c.s unless turbo far spacing, and you can always os 5k which has much better proration and some more cancels/routes. Gotta redo the video.
+*Backdash OS*
+I gotta redo this video for 5K and 2K.
 ![](https://youtu.be/Vfo92B0ZIuY)
