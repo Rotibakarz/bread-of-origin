@@ -1,8 +1,13 @@
+---
+title: Decel TP Mix
+socialDescription: '"Imma block this wack-ass mixup."'
+socialImage: blank
+---
+[[index|Home]] ❯ [[Setups|Setups]] ❯ [[Decel]] ❯ [[Decel TP Mix]]
 # Decel TP Mix
-A ![[tc3.png|24]] setup that allows you to switch to ![[tc1.png|24]] off any 6H HKD.
+One of Asuka's most diabolical setup, you start out in ![[tc3.png|24]] to get ![[tp.png|24]] & either ![[dhm.png|24]] / ![[tardus.png|24]] / ![[bitshift.png|24]]. Then upon landing a `6H` combo ender you switch to ![[tc1.png|24]] to setup a hard-to-block crossup utilizing ![[slow_staff.png|24]] guardcrush and right after directly transition into the [[Decel Arpeggio Funblockable]] Setup. (This can also be done purely in ![[tc1.png|24]] but it requires you to spend meter to FO ![[FO.png|24]] and search for the ![[tp.png|24]])
 
-A TC3 mixup that can be used in TC1 as well
+That is just a brief explanation of how the setup works, our beloved Madchu has made a video to further showcase the setup and it's deeper layers.
 
-- A switch test case setup that can work both in TC1 and TC3 that is done off a simple 6H knockdown.
-- In TC1 it requires you to use FO
-- In TC3 you don't require FO, you just need DHM and TP
+*The slow staff crossup scrolls by Madchu*
+![The slow staff crossup scrolls](https://youtu.be/xJWuM4reNOk)

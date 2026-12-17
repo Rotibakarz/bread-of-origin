@@ -7,7 +7,7 @@ Because it is also a true meaty, if done perfectly leaves you `+6` making it a g
 
 >[!danger]
 >[!danger]
->Throw > ![[slow_staff.png|24]]/![[lowpass.png|24]] > 214X > c.S
+>`Throw >` ![[slow_staff.png|24]]`/`![[lowpass.png|24]] `> 214X > c.S`
 
 *12f+ Reversal Safejab*
 13f reversal safejab.mp4
