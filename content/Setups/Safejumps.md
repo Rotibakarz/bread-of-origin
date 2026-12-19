@@ -4,7 +4,7 @@ socialDescription: Asuka Safejumps
 socialImage: blank
 ---
 [[index|Home]] ❯ [[Setups|Setups]] ❯ [[Safejumps|Safejumps]]
-# Safejump
+# Safejumps
 ℹ️ [[Backdash OS]]
 ## Spell-less
 - [[Throw]]

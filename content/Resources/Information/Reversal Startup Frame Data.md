@@ -3,6 +3,7 @@ socialImage: ascii-asuka-intro.gif
 socialDescription: List of each character's fastest reversal
 ---
 # Reversals
+A list of every character's fastest reversal, it does not account for characters with multiple reversals like Baiken who have a 1f Parry and 9f Overdrive Reversal. You can find more notes about this below.
 
 |     Startup      | Character's Fastest Reversal                                                                                                                                                                |
 | :--------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -19,6 +20,12 @@ socialDescription: List of each character's fastest reversal
 |       N/A        | ![[slayer_chibi.png\|80]]![[zato_chibi.png\|80]]![[chaos_chibi.png\|80]]![[asuka_r_chibi.png\|80]]![[venom_chibi.png\|80]]![[robo-ky_chibi.png\|80]]                                        |
 <br/>
 <br/>
+
+# Notes
+- Although Baiken's `1f` parry may seem scary, surprisingly it actually loses to projectiles. Now did you know Asuka's `2D` is considered a projectile? Yes, this means we get to entirely ignore this parry mechanic on their wakeup by simply doing `2D`/Cube Okizeme. 
+
+# Super Wallbreak Safejump Notes
+
 
 ## Super Wallbreak Safejump Notes (Rewrite this)
 Just because a character has an reversal overdrive doesn't mean they will always have 50 meter, it can be worth checking their meter before deciding between cube oki or a safejump to save resources.

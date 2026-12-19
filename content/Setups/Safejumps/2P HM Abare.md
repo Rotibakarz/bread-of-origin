@@ -1,13 +1,12 @@
 [[index|Home]] ❯ [[Safejumps|Safejumps]] ❯ [[2P HM Abare]]
 # 2P Abare SJ
-Pretty much just the [[6H|6H Safejump]] Safejump but specifically using a 2P started combo
+Pretty much just the [[6H|6H Safejump]] but specifically using a `2P` starter combo. The benefit of this specific combo is it can reliably safejump against `9f` reversals, just make sure **not to delay any part of the combo**. 
 
-Pretty much just the [[6H]] Safejump but specifically using it in a 2P abare combo which can reliably safejump against 9f reversals. However you cannot delay any part of this combo, even a microdash 5K can make mess up the timing so you have to land 2P relatively close to the opponent so that your immediate 5K will not miss.
+Against `10f+` reversals you are given a bit more leniency so you can fit in a microdash after the ![[hm.png|24]] to stay closer to your opponent, just don't delay it too long or you'll leave a small window where your opponent can `5P` you.
 
-Inputs:
-2P > HM > Recover Mana > 5K > 6H > Bookmark > Recover Mana > IAD j.D
+>[!danger]
+>[!danger]
+>`2P >` ![[hm.png|24]] `> Recover Mana > 5K > 6H > Bookmark > Recover Mana > IAD j.D`
 
 *2P HM Abare*
-
-
 ![](https://youtu.be/Xycj9Z2HFB8)

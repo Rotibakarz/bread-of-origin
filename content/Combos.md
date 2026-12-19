@@ -17,4 +17,4 @@ socialImage: my-images/tnn-cover-2.gif
 - [[Charged Dust]]
 - Resource-less 6K CH 
 ## Misc
-- Tc3 Delusional Mixups
+- j.D Fuzzy Combo Guide

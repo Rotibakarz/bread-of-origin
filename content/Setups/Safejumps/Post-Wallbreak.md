@@ -16,7 +16,7 @@ In these cases, feel free to just place a cube on their wake-up instead, with ![
 |    Reversal     | Character                                                                                                                                                                                                            |
 | :-------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Meterless<br>9f | ![[baiken_chibi.png\|80]]![[sol_chibi.png\|80]]![[bridget_chibi.png\|80]]![[sin_chibi.png\|80]]![[unika_chibi.png\|80]]![[lucy_chibi.png\|80]]![[chipp_chibi.png\|80]]![[leo_chibi.png\|80]]![[ragna_chibi.png\|80]] |
-| Overdrive<br>9f | ![[anji_chibi.png\|80]]![[ky_chibi.png\|80]]![[millia_chibi.png\|80]]![[ramlethal_chibi.png\|80]]![[nagoriyuki_chibi.png\|80]]![[gio_chibi.png\|80]]![[i-no_chibi.png\|80]]                                          |
+| Overdrive<br>9f | ![[anji_chibi.png\|80]]![[ky_chibi.png\|80]]![[millia_chibi.png\|80]]![[ramlethal_chibi.png\|80]]![[nagoriyuki_chibi.png\|80]]![[gio_chibi.png\|80]]![[i-no_chibi.png\|80]]<br>*No 50 Meter means no Reversal :>*    |
 <br>
 
 ## Characters it works against

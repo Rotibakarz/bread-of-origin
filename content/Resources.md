@@ -13,13 +13,13 @@ socialImage: my-images/tnn-cover-3.gif
 - 🔴 [[Channels & Streamers|Channels & Streamers]]
 - 🎥 [==Replay Theater==](https://replaytheater.app/?game=strive&c1=Asuka+R%E2%99%AF)
 ## Information
-- [[Resources/Test Case Overview|Test Case Overview]]
+- [[Test Case Overview|Test Case Overview]]
 - [[Reversal Startup Frame Data]]
-- Spell Cancel Frame Data
+- [[Spell Cancel Frame Data]]
 ## Offense
 - Basic Roundstart Advice
 - OOM Notes
-- [[Resources/Dash Kara|Dash Kara]]
+- [[Dash Kara|Dash Kara]]
 - Full Order Mini Guide
 - [[Wallbreak Arpeggio]]
 ## Misc Tech
