@@ -11,10 +11,10 @@ socialImage: my-images/tnn-cover-2.gif
 ## Bread N Butters
 - [[BnB Combo]]
 - [[BnB DP Punish]] 
-- [[Air Route]]
+- [[Combos/Air Route]]
 ## Optimals
 - [[DP Punish]]
-- [[Charged Dust]]
+- [[DP Punish#Charged Dust|Charged Dust]]
 - Resource-less 6K CH 
 ## Misc
-- j.D Fuzzy Combo Guide
+- [[Fuzzy Combo Guide]]

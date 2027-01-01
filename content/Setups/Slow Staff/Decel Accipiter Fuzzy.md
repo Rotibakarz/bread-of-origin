@@ -1,2 +1,4 @@
 # Decel Accipiter Fuzzy
-- Deccel, DHM, Accipiter in some order, then rising j.K
+This setup abuses a particular trick Asuka has, if the opponent at any point decides to standblock a cube with ![[slow_staff.png|24]] active, you can go for an instant overhead `j.K` and convert off it, all without using meter.
+
+There are multiple ways to trick an opponent into standblocking but the consistent way is to force them with :accipiter:, it's a bit of a surprise mix as the opponent not only has to block the accipiter hidden behind the :dhm:, but also block the surprise IOH right after, the only downside to this is it uses around 46% mana, it is debatable whether this is worth as most probably can't react to accipiter anyways, but when facing against someone who can consistently react, it can be a strong mix to catch them offguard.

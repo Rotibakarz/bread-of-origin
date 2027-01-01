@@ -1,2 +1,2 @@
-# j.D Fuzzy Combo Guide
+# Fuzzy Combo Guide
 🚧Work in Progress🚧

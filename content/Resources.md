@@ -14,7 +14,7 @@ socialImage: my-images/tnn-cover-3.gif
 - 🎥 [==Replay Theater==](https://replaytheater.app/?game=strive&c1=Asuka+R%E2%99%AF)
 ## Information
 - [[Test Case Overview|Test Case Overview]]
-- [[Reversal Startup Frame Data]]
+- [[Wakeup Reversal Startup]]
 - [[Spell Cancel Frame Data]]
 ## Offense
 - Basic Roundstart Advice

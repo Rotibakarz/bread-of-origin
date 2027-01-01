@@ -4,7 +4,8 @@ Aliases: `Lowpass`, `Overhead Staff`, `High Gravity Staff`
 Different ways to setup Lowpass
 - [[6H Lowpass Setup]]
 - [[Aquila Lowpass Fuzzy]]
-- [[Reversal Safe Lowpass Oki]]
+- [[Tardus Oki]]
+- [[Lowpass MSP Oki]]
 ## Pressure
 - [[Lowpass Blockstrings]]
 - [[Lowpass IAD Screamer Fuzzy]]

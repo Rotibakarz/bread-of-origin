@@ -1,3 +1,9 @@
+---
+title: Aquila Crossup
+socialDescription: I used this to catch fish (My opponents)
+socialImage: blank
+---
+
 # Aquila Crossup
 Copy pasting the explanation from Zikra
 >the Aquila setup from earlier is Aquila -> run up (you need the dashmomentum to crossup, otherwise it just samesides) -> 2D -> recover mana or bookmark -> Rising j.P framekill -> j.K > 7j.K -> 7j.D -> Terra, another Aquila, or an RRC so you can pick the setup up with a combo. You can also convert from it with a Screamer if you did the Aquila close to the corner with your back to the wall, so it wallbounces if you land the setup 

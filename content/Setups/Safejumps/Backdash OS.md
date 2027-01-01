@@ -1,11 +1,15 @@
-[[index|Home]] ❯ [[Safejumps|Safejumps]] ❯ [[Backdash OS]]
+---
+title: Backdash OS
+socialDescription: Break glass in case of backdash addicts.
+socialImage: blank
+---
+[[index|Home]] ❯ [[Setups|Setups]] ❯ [[Safejumps|Safejumps]] ❯ [[Backdash OS]]
 # Backdash OS
-Opponents can backdash our `j.D` meaty, the simple counterplay to this however is to just do a delayed `5K` or `2K` for consistency.
+A lot of our safejumps are backdashable, the simple counterplay is to time a `c.S/5K/2K` on the exact timing when j.D should hit on block, tho preferably `5K` or `2K` for consistency.
 
 >[!danger]
 >[!danger]
 > `j.D Meaty > dl 5K/2K`
 
 *Backdash OS*
-I gotta redo this video for 5K and 2K.
-![](https://youtu.be/Vfo92B0ZIuY)
+![Backdash OS](https://youtu.be/gjA1vLWJPmE)

@@ -1,9 +1,19 @@
-[[index|Home]] ❯ [[Setups]] ❯ [[6H Lowpass Setup]]
+---
+title: 6H Lowpass Setup
+socialDescription: Waiter! Waiter! More overheads please!
+socialImage: blank
+---
+[[index|Home]] ❯ [[Setups|Setups]] ❯ [[Safejumps|Safejumps]] ❯ [[6H Lowpass Setup]]
 # 6H Lowpass Setup
-An extremely easy and strong way to setup lowpass, highly recommended to learn for any overhead slop enjoyers.
+An extremely easy and strong way to setup lowpass okizeme, there are two versions of this setup.
 
-There are two versions of this setup.
+# j.D Meaty
+Meaties with j.D, however it can be inconsistent against 9f reversals, you can read more about it in the [[6H|6H Safejump]] as it has the same problem.
 
-![](https://youtu.be/PwMQ7tj9uHI )
+*6H Lowpass j.D*
+![6H Lowpass j.D](https://youtu.be/D3_KKVO2zbk)
+# fdc j.K Meaty
+A lot more harder to input however offers far more consistency than the j.D variation. It is also a fast button that's great to strike throw with.
 
-![](https://youtu.be/VCQPAGJ4tzY)
+*6H Lowpass j.K*
+![6H Lowpass j.K](https://youtu.be/_UchasGKEmU)

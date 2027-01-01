@@ -12,13 +12,14 @@ socialImage: blank
 - [[Post-Wallbreak]]
 - [[6H]]
 - [[Post 5D BRC]]
-- [[SJ j.K Air Route]]
+- [[Air Route]]
 - [[HKD Fuzzy (Manual Timed)]]
 ## Spells
-- ![[hm.png|30]] [[2P HM Abare]]
-- ![[terra.png|30]] [[j.Terra SJ]]
+- ![[hm.png|30]] [[2P HM]]
+- ![[terra.png|30]] [[j.Terra]]
 - ![[aquila.png|30]] [[Basic Aquila Fuzzy]]
 ## Staffs
 - ![[staff.png|30]] [[12f Reversal Safejab]]
 - ![[lowpass.png|30]] [[6H Lowpass Setup]]
-- ![[lowpass.png|30]] [[Reversal Safe Lowpass Oki]]
+- ![[lowpass.png|30]] [[Tardus Oki]]
+- ![[lowpass.png|30]] [[Lowpass MSP Oki]]

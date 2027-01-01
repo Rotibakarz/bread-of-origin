@@ -13,7 +13,7 @@ Landing any kind of knockdown can possibly give enough frame advantage for it, y
 
 Single spells like ![[tardus.png|24]] & `Lv5`![[bitshift.png|24]]also have tons of plus frames you can even get a gapless j.D fuzzy. ![[slow_staff.png|24]]+![[dhm.png|24]] also leaves you just plus enough for it to frametrap, as shown in the [[Decel DHM Fuzzy]].
 
-*Tardus & Bitshift j.D Fuzzy*
+*Tardus & Bitshift j.D Fuzzy* (Bot set to DP on block)
 ![[Plus Spell j.D Fuzzy.gif|300]]
 
 *![[warning.png|20]] Warning: Against Cinematic Reversals this fuzzy when timed right is 100% safe against it; however against meterless DPs, because they don't freeze the game like Cinematic Reversals and eat your inputs, if you buffer the input for the fuzzy high (`jc j.K`) or fuzzy low (`2K`) before the DP comes out, you'll get hit anyways.*
@@ -34,4 +34,4 @@ Then the moment `j.D` connects, you want to instantly jump cancel into `j.K` for
 
 If you have trouble performing this input, no worries! This is actually quite the tricky input for beginnersukas. With practice you'll be able to get it consistently and don't give up! It is highly recommended you learn this fuzzy as having both a safejump and 50/50 highlow in one button is incredibly strong.
 ## Combo Guide
-You can learn how to combo off this fuzzy in [[j.D Fuzzy Combo Guide]].
+You can learn how to combo off this fuzzy in [[Fuzzy Combo Guide]].
