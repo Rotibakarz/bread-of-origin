@@ -13,3 +13,5 @@ A 50 meter [[j.D Fuzzy]] that can be done after a charged dust combo, you can fi
 
 *Post 5D BRC*
 ![Post 5D BRC](https://youtu.be/2DOtMHDW94w)
+
+*![[pencil.png|24]] Found by Jinsang*

@@ -14,3 +14,5 @@ When landing an aircasted Terra hit, you can either cast a cube to convert into 
 
 *j.Terra Safejump*
 ![j.Terra Safejump](https://youtu.be/jH_ulYnAVss)
+
+*![[pencil.png|24]] Found by Jinsang*

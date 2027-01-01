@@ -25,3 +25,5 @@ A lot more harder to input however offers far more consistency than the j.D vari
 
 *6H Lowpass j.K*
 ![6H Lowpass j.K](https://youtu.be/_UchasGKEmU)
+
+*![[pencil.png|24]] Found by Jinsang & STBoi*
